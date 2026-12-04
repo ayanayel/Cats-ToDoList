@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farm Quests - Cat To-Do</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- scenery -->
+  <div id="sky"></div>
+  <div id="hills"><i></i><i></i><i></i></div>
+  <div id="ground"></div>
+  <div id="night"></div>
+
+  <!-- the app -->
+  <main>
+    <div class="hud">
+      <div class="pill"><canvas id="coin" width="7" height="7"></canvas><span id="gold">0g</span></div>
+      <div class="pill" id="clock">Day 1 6:00 AM</div>
+    </div>
+
+    <div class="sign">FARM QUESTS</div>
+
+    <div class="panel"><div class="paper">
+      <form id="f">
+        <input id="t" maxlength="60" placeholder="Plant a new quest..." autocomplete="off" aria-label="New task">
+        <button class="add" type="submit">PLANT</button>
+      </form>
+      <ul id="list"></ul>
+      <div class="count" id="count"></div>
+    </div></div>
+  </main>
+
+  <!-- animated friends -->
+  <canvas id="bfly" width="7" height="4"></canvas>
+  <div id="cat"><div id="say"></div><div id="sprite"></div></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
